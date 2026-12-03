@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.12.1"
+  version: "0.13.0"
   test_skip_args: >-
     -m "not performance"
     --ignore=tests/conformance
@@ -30,7 +30,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/a2ui-agent-sdk/a2ui_agent_sdk-${{ version }}.tar.gz
-  sha256: 4cfc6450d06e87a7fbbe4419cd474c1fadb1006bc0f309067cbae8839db7d062
+  sha256: 2b3249a0015358cc058e3dd431fd1696b9c3909a56a17c98347c8fbdabe7e33c
 
 build:
   number: 0
@@ -45,7 +45,7 @@ requirements:
     - hatch-vcs
   run:
     - python >=${{ python_min }}
-    - a2ui-core >=0.7.0,<0.8.0
+    - a2ui-core >=0.8.0,<0.9.0
     - antlr4-python3-runtime >=4.13.0,<4.14.0
     - jsonschema >=4.0.0
     - pydantic >=2.11.0
