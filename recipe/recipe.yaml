@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.0"
+  version: "0.14.1"
   test_skip_args: >-
     -m "not performance"
     --ignore=tests/conformance
@@ -30,7 +30,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/a2ui-agent-sdk/a2ui_agent_sdk-${{ version }}.tar.gz
-  sha256: 2b3249a0015358cc058e3dd431fd1696b9c3909a56a17c98347c8fbdabe7e33c
+  sha256: e4371bd668dd9187a416c919f095931a3331ffcb6ca8b08f95cb41dec64a850b
 
 build:
   number: 0
